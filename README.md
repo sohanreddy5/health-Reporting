@@ -1,6 +1,6 @@
 # Project Health Reporting Agent
 
-This repository contains the complete implementation of the **Project Health Reporting Agent** developed for the Zycus AI Engineer Intern technical assignment. 
+This repository contains the complete implementation of the **Project Health Reporting Agent** d
 
 The system automates portfolio health monitoring by parsing Smartsheet-exported project plans, applying an objective RAG methodology, invoking an AI agent to draft detailed weekly reports, and synthesizing cross-project trends into an interactive, client-ready executive slide deck.
 
